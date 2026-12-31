@@ -7,4 +7,4 @@ the agent edits a branch and opens a pull request for review.
 
 ## Usage
 
-Run the example script and read the output.
+Run the example script and review the output.
