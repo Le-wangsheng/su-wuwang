@@ -50,8 +50,7 @@ $$r_i\longleftarrow r_i-x_1r_{i-1}$$
 （自下而上，故第 $i-1$ 行在变换时仍是原来的行）。倍加变换不改变行列式，且对 $i\ge2,\ j\ge2$，
 $$a_{ij}=x_j^{\,i-1}-x_1x_j^{\,i-2}=x_j^{\,i-2}(x_j-x_1),$$
 而第 $1$ 列变为 $(1,0,\dots,0)^{\mathrm T}$。按第 $1$ 列展开（按列展开定理）得
-$$D_n=\det\bigl(x_j^{\,i-2}(x_j-x_1)\bigr)_{2\le i,j\le n}
-=\Bigl[\prod_{j=2}^{n}(x_j-x_1)\Bigr]\cdot\det\bigl(x_j^{\,i-2}\bigr)_{2\le i,j\le n},$$
+$$D_n=\det\bigl(x_j^{\,i-2}(x_j-x_1)\bigr)_{2\le i,j\le n} =\Bigl[\prod_{j=2}^{n}(x_j-x_1)\Bigr]\cdot\det\bigl(x_j^{\,i-2}\bigr)_{2\le i,j\le n},$$
 其中第二步用了「某列的公因子可提到行列式外」（逐列提取 $x_j-x_1$）。余下因子正是关于 $x_2,\dots,x_n$ 的 $n-1$ 阶范德蒙德行列式，由归纳假设等于 $\prod_{2\le i<j}(x_j-x_i)$。于是
 $$D_n=\prod_{2\le j\le n}(x_j-x_1)\prod_{2\le i<j\le n}(x_j-x_i)=\prod_{1\le i<j\le n}(x_j-x_i).\qquad\blacksquare$$
 
@@ -66,9 +65,7 @@ $$\prod_{j<l}(x_l-x_j)=\Bigl[\prod_{\substack{j<l,\ j,l\ne i}}(x_l-x_j)\Bigr]\cd
 且 $\prod_{j<i}(x_i-x_j)=(-1)^{i-1}\prod_{j<i}(x_j-x_i)$，故
 $$\prod_{j<i}(x_i-x_j)\prod_{l>i}(x_l-x_i)=(-1)^{i-1}\prod_{j\ne i}(x_j-x_i).$$
 合并得
-$$c_i=\frac{(-1)^{n+i}\prod_{j<l,\,j,l\ne i}(x_l-x_j)}{(-1)^{i-1}\prod_{j\ne i}(x_j-x_i)\prod_{j<l,\,j,l\ne i}(x_l-x_j)}
-=\frac{(-1)^{n+1}}{\prod_{j\ne i}(x_j-x_i)}
-=\frac{1}{\prod_{j\ne i}(x_i-x_j)},$$
+$$c_i=\frac{(-1)^{n+i}\prod_{j<l,\,j,l\ne i}(x_l-x_j)}{(-1)^{i-1}\prod_{j\ne i}(x_j-x_i)\prod_{j<l,\,j,l\ne i}(x_l-x_j)} =\frac{(-1)^{n+1}}{\prod_{j\ne i}(x_j-x_i)} =\frac{1}{\prod_{j\ne i}(x_i-x_j)},$$
 最后一步因为 $\dfrac{(-1)^{n+1}}{\prod_{j\ne i}(x_j-x_i)}=\dfrac{(-1)^{n+1}(-1)^{n-1}}{\prod_{j\ne i}(x_i-x_j)}=\dfrac{1}{\prod_{j\ne i}(x_i-x_j)}$。
 
 这个 $c_i$ 与 $b$ 的取值无关。既然 $c$ 是 $Mc=e_{n-1}$ 的解，它就同时满足全部 $n$ 个方程，即对一切 $0\le k\le n-1$，
@@ -161,8 +158,7 @@ $$\begin{vmatrix}A&B\\C&D\end{vmatrix}=\bigl|AD-CB\bigr|.$$
 ### 参考证明
 
 **(1) 第一步：$A$ 可逆时。** 记 $\mathbf M=\begin{pmatrix}A&B\\C&D\end{pmatrix}$。左乘分块初等矩阵 $\begin{pmatrix}I&O\\-CA^{-1}&I\end{pmatrix}$（第三类分块初等矩阵，行列式为 $1$）：
-$$\begin{pmatrix}I&O\\-CA^{-1}&I\end{pmatrix}\begin{pmatrix}A&B\\C&D\end{pmatrix}
-=\begin{pmatrix}A&B\\O&D-CA^{-1}B\end{pmatrix}.$$
+$$\begin{pmatrix}I&O\\-CA^{-1}&I\end{pmatrix}\begin{pmatrix}A&B\\C&D\end{pmatrix} =\begin{pmatrix}A&B\\O&D-CA^{-1}B\end{pmatrix}.$$
 右端是分块上三角阵，其行列式等于对角块行列式之积（分块三角阵的行列式由对角块决定），故
 $$|\mathbf M|=|A|\cdot|D-CA^{-1}B|=\bigl|A(D-CA^{-1}B)\bigr|=\bigl|AD-ACA^{-1}B\bigr| .$$
 末步用了数乘：$|A|\cdot|X|=|AX|$。再由 $AC=CA$ 得 $ACA^{-1}=C$（两边右乘 $A^{-1}$），于是 $|\mathbf M|=|AD-CB|$。
@@ -264,8 +260,7 @@ $$\gamma_j=\alpha_j-\sum_{i=1}^{j-1}\frac{(\alpha_j,\varepsilon_i)}{(\varepsilon
 其中 $(\cdot,\cdot)$ 为通常内积。由归纳法可得 $\varepsilon_1,\dots,\varepsilon_r$ 两两正交且均为单位向量（$\varepsilon_i^{\mathrm T}\varepsilon_k=\delta_{ik}$），并且 $\gamma_j\ne0$——否则 $\alpha_j\in\operatorname{span}\{\alpha_1,\dots,\alpha_{j-1}\}$，与线性无关矛盾。
 
 把上面的构造反解出来：对每个 $j$，
-$$\alpha_j=\gamma_j+\sum_{i<j}(\alpha_j,\varepsilon_i)\varepsilon_i=\sum_{i\le j}r_{ij}\varepsilon_i,\qquad
-r_{ij}=(\alpha_j,\varepsilon_i)\ (i<j),\quad r_{jj}=\|\gamma_j\|>0 .$$
+$$\alpha_j=\gamma_j+\sum_{i<j}(\alpha_j,\varepsilon_i)\varepsilon_i=\sum_{i\le j}r_{ij}\varepsilon_i,\qquad r_{ij}=(\alpha_j,\varepsilon_i)\ (i<j),\quad r_{jj}=\|\gamma_j\|>0 .$$
 记 $A=(\alpha_1,\dots,\alpha_r)\in\mathbb{R}^{n\times r}$，$E=(\varepsilon_1,\dots,\varepsilon_r)$，$R=(r_{ij})$（上三角，对角元 $>0$），则上式即 $A=ER$，且 $E^{\mathrm T}E=I_r$。于是
 $$G=A^{\mathrm T}A=R^{\mathrm T}E^{\mathrm T}ER=R^{\mathrm T}R .$$
 由行列式的乘法性与上三角阵行列式等于对角元之积，
@@ -399,8 +394,7 @@ $$\det(\mu I-A^{-1})=\frac{(-1)^{n}\mu^{n}}{|A|}\,f_A\!\left(\frac{1}{\mu}\right
 **(1)** 用 Leibniz 公式展开行列式：
 $$f_A(\lambda)=\sum_{\sigma\in S_n}\operatorname{sgn}\sigma\prod_{i=1}^{n}\bigl(\lambda\delta_{i,\sigma(i)}-a_{i,\sigma(i)}\bigr).$$
 若 $\sigma\ne\mathrm{id}$，则至少有两个 $i$ 使 $\sigma(i)\ne i$，从而乘积中非对角因子（不含 $\lambda$）至少两个，$\lambda$ 的次数 $\le n-2$。于是次数 $\ge n-1$ 的项只由 $\sigma=\mathrm{id}$ 贡献：
-$$f_A(\lambda)=\prod_{i=1}^{n}(\lambda-a_{ii})+\bigl(\text{次数}\le n-2\ \text{的多项式}\bigr)
-=\lambda^{n}-(\operatorname{tr}A)\lambda^{n-1}+\cdots .$$
+$$f_A(\lambda)=\prod_{i=1}^{n}(\lambda-a_{ii})+\bigl(\text{次数}\le n-2\ \text{的多项式}\bigr) =\lambda^{n}-(\operatorname{tr}A)\lambda^{n-1}+\cdots .$$
 另一方面由代数基本定理，$f_A$ 在 $\mathbb{C}$ 上分解为 $f_A(\lambda)=\prod_{i=1}^{n}(\lambda-\lambda_i)$，按 Vieta 公式其 $\lambda^{n-1}$ 系数为 $-\sum_i\lambda_i$，常数项为 $(-1)^n\prod_i\lambda_i$。比较系数得
 $$\sum_{i=1}^{n}\lambda_i=\operatorname{tr}A,\qquad \prod_{i=1}^{n}\lambda_i=f_A(0)=|-A|=\frac{1}{(-1)^n}\cdot(-1)^n|A|=|A| .$$
 最后一句：$A$ 可逆 $\iff|A|\ne0\iff\prod_i\lambda_i\ne0\iff$ 无零特征值。$\blacksquare$
@@ -408,9 +402,7 @@ $$\sum_{i=1}^{n}\lambda_i=\operatorname{tr}A,\qquad \prod_{i=1}^{n}\lambda_i=f_A
 **(2)** 因为 $|A|\ne0$ 时 $0$ 不是特征值。对 $\mu\ne0$，
 $$\mu I-A^{-1}=A^{-1}(\mu A-I)=A^{-1}\cdot\mu\Bigl(A-\frac{1}{\mu}I\Bigr),$$
 取行列式并用 $|A^{-1}|=|A|^{-1}$、$|cX|=c^n|X|$：
-$$\det(\mu I-A^{-1})=|A|^{-1}\mu^{n}\Bigl|A-\frac{1}{\mu}I\Bigr|
-=|A|^{-1}\mu^{n}(-1)^{n}\Bigl|\frac{1}{\mu}I-A\Bigr|
-=\frac{(-1)^{n}\mu^{n}}{|A|}f_A\!\left(\frac{1}{\mu}\right).$$
+$$\det(\mu I-A^{-1})=|A|^{-1}\mu^{n}\Bigl|A-\frac{1}{\mu}I\Bigr| =|A|^{-1}\mu^{n}(-1)^{n}\Bigl|\frac{1}{\mu}I-A\Bigr| =\frac{(-1)^{n}\mu^{n}}{|A|}f_A\!\left(\frac{1}{\mu}\right).$$
 右端是 $\mu$ 的多项式（通分后），故该等式对一切 $\mu$ 成立。于是 $\det(\mu I-A^{-1})=0\iff f_A(1/\mu)=0\iff 1/\mu\in\{\lambda_i\}\iff\mu\in\{\lambda_i^{-1}\}$；而两端同次且首项系数为 $\prod\lambda_i^{-1}$，按重数一致。$\blacksquare$
 
 **(3)** 设 $A\xi=\lambda\xi$（$\xi\ne0$，$\lambda\ne0$）。由 (1) 题 2(1) 的 $A^*=|A|A^{-1}$，
@@ -449,12 +441,10 @@ $$\det(\lambda I-AB)=\det(\lambda I-BA).$$
 设 $\lambda\ne0$，考虑 $(m+n)$ 阶分块矩阵 $\mathbf M=\begin{pmatrix}\lambda I_m&A\\ B&I_n\end{pmatrix}$，用两种方式作分块消元，两种乘子都是第三类分块初等矩阵（行列式为 $1$），故不改变行列式。
 
 *方式一*：左乘 $\begin{pmatrix}I_m&-A\\ O&I_n\end{pmatrix}$（第 $1$ 块行减去 $A$ 倍第 $2$ 块行）：
-$$\begin{pmatrix}I_m&-A\\O&I_n\end{pmatrix}\mathbf M=\begin{pmatrix}\lambda I_m-AB&O\\ B&I_n\end{pmatrix}
-\Longrightarrow\quad |\mathbf M|=\det(\lambda I_m-AB)\cdot|I_n|=\det(\lambda I_m-AB).$$
+$$\begin{pmatrix}I_m&-A\\O&I_n\end{pmatrix}\mathbf M=\begin{pmatrix}\lambda I_m-AB&O\\ B&I_n\end{pmatrix} \Longrightarrow\quad |\mathbf M|=\det(\lambda I_m-AB)\cdot|I_n|=\det(\lambda I_m-AB).$$
 
 *方式二*：左乘 $\begin{pmatrix}I_m&O\\ -\frac{1}{\lambda}B&I_n\end{pmatrix}$（第 $2$ 块行减去 $\frac{1}{\lambda}B$ 倍第 $1$ 块行）：
-$$\begin{pmatrix}I_m&O\\-\frac{1}{\lambda}B&I_n\end{pmatrix}\mathbf M=\begin{pmatrix}\lambda I_m&A\\ O&I_n-\frac{1}{\lambda}BA\end{pmatrix}
-\Longrightarrow\quad |\mathbf M|=\det(\lambda I_m)\cdot\det\Bigl(I_n-\frac{1}{\lambda}BA\Bigr)=\lambda^{m}\det\Bigl(I_n-\tfrac{1}{\lambda}BA\Bigr).$$
+$$\begin{pmatrix}I_m&O\\-\frac{1}{\lambda}B&I_n\end{pmatrix}\mathbf M=\begin{pmatrix}\lambda I_m&A\\ O&I_n-\frac{1}{\lambda}BA\end{pmatrix} \Longrightarrow\quad |\mathbf M|=\det(\lambda I_m)\cdot\det\Bigl(I_n-\frac{1}{\lambda}BA\Bigr)=\lambda^{m}\det\Bigl(I_n-\tfrac{1}{\lambda}BA\Bigr).$$
 
 两式相等：
 $$\det(\lambda I_m-AB)=\lambda^{m}\det\Bigl(I_n-\tfrac{1}{\lambda}BA\Bigr).$$
@@ -546,8 +536,8 @@ $\beta=(1,1,-1)^{\mathrm T}$ 时 $\mu=0$，$A^2=O$，特征值 $\{0:3\}$，`is_d
 | 编号 | 模块 | 题型内核 | 主要工具 |
 |---|---|---|---|
 | 1 | 行列式 | 范德蒙德 + 克莱姆的结构性应用 | 按列展开、提公因子、Cramer |
-| 2 | 矩阵 | 伴随矩阵的秩与行列式 | $AA^*=|A|I$、$\operatorname{Im}A^*\subseteq\ker A$、摄动延拓 |
-| 3 | 矩阵 | 分块行列式 $|AD-CB|$ | 分块初等矩阵、多项式恒等 |
+| 2 | 矩阵 | 伴随矩阵的秩与行列式 | $AA^*=\lvert A\rvert I$、$\operatorname{Im}A^*\subseteq\ker A$、摄动延拓 |
+| 3 | 矩阵 | 分块行列式 $\lvert AD-CB\rvert$ | 分块初等矩阵、多项式恒等 |
 | 4 | 向量 | 过渡矩阵与秩的不变性 | 基下表示唯一、极大无关组 |
 | 5 | 向量 | Gram 矩阵与施密特正交化 | 内积、$G=R^{\mathrm T}R$ |
 | 6 | 方程组 | $r(A^{\mathrm T}A)=r(A)$、正规方程 | 解空间维数、$\|Ax\|^2$ |
